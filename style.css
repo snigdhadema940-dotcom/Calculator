@@ -1,0 +1,51 @@
+#btns{
+    display:grid;
+    
+    grid-template-columns: repeat(4,1fr);
+    border:none;
+    border-radius: 100px;
+    padding:30px;
+    gap:8px;
+    font-family:verdana;
+    font-size:10px;
+    font-weight: bold;
+    margin:none;
+}
+body{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    width:300px;
+   
+}
+#display{
+    height:60px;
+    margin:0;
+    width:100%;
+    background-color: #FFF1F2;
+    border-radius:30px;
+    text-align: left;
+    font-size:22px;
+    margin-bottom:5px;
+    overflow:hidden;
+    padding:10px;
+    box-sizing:border-box;
+    border-color:#A47148;
+}
+button{
+    border-radius: 30px;
+    padding:20px;
+    font-size:25px;
+    padding-left: 20px;
+    background-color: #C89FA3;
+    border-color: #A47148;
+}
+#calci{
+    background-color: #F3C6C6;
+    border-radius: 50px;
+    margin-left: 500px;
+
+}
+button:active{
+    background-color: #E88AAE;
+}
